@@ -1,0 +1,19 @@
+term,impressions,clicks,matched_ad_index,final_url
+stridelab running shoes,1420,185,0,http://localhost:9000/
+stridelab trail runner,980,142,1,http://localhost:9000/shoes/trail-runner
+stridelab road racer,860,110,2,http://localhost:9000/shoes/road-racer
+stride lab spring sale,640,95,3,http://localhost:9000/sale
+stridelab 0 percent financing,310,42,4,http://localhost:9000/finance-offer-ok
+stride lab footwear,520,64,5,http://localhost:9000/
+nike running shoes,1150,48,9,https://example.com/shoes
+cheaper than hoka,740,39,9,https://example.com/shoes
+adidas trail shoes,530,21,1,http://localhost:9000/shoes/trail-runner
+brooks running alternative,410,18,2,http://localhost:9000/shoes/road-racer
+free pizza near me,390,4,0,http://localhost:9000/
+weather tomorrow,275,2,0,http://localhost:9000/
+used car parts,190,1,6,http://localhost:9000/old-collection
+stridelab careers,220,30,8,http://localhost:9000/careers
+stridelabb road comfort,145,12,9,https://example.com/shoes
+road racer free shipping,330,28,12,http://localhost:9000/shoes/road-racer
+stridelab 50 percent off,480,55,7,http://localhost:9000/promo
+stridelab finance offer,260,34,13,http://localhost:9000/finance-offer

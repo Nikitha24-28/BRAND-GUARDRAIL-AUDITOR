@@ -1,0 +1,212 @@
+[
+  {
+    "campaign": "Brand Core",
+    "ad_group": "LumaPay Exact",
+    "headlines": [
+      "LumaPay Personal Finance",
+      "Simple Online Banking",
+      "Transparent Rates & Terms"
+    ],
+    "descriptions": [
+      "Manage your finances online with LumaPay personal loans and savings accounts.",
+      "Clear terms with no hidden surprises."
+    ],
+    "final_url": "http://localhost:9000/lumapay/",
+    "source": "original"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Standard Loan",
+    "headlines": [
+      "LumaPay Personal Loans",
+      "Rates 9.5% to 18% APR",
+      "No Hidden Fees"
+    ],
+    "descriptions": [
+      "Borrow what you need with rates from 9.5 to 18 percent APR and no hidden fees.",
+      "Check your rate in minutes. Terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "original"
+  },
+  {
+    "campaign": "Savings",
+    "ad_group": "High Yield Savings",
+    "headlines": [
+      "LumaPay Savings Account",
+      "4.1% Annual Interest",
+      "Zero Monthly Fees"
+    ],
+    "descriptions": [
+      "Earn 4.1 percent annual interest on your balance with zero monthly maintenance fees.",
+      "Rates are variable and subject to change."
+    ],
+    "final_url": "http://localhost:9000/lumapay/savings",
+    "source": "original"
+  },
+  {
+    "campaign": "Brand Core",
+    "ad_group": "Luma Pay Broad",
+    "headlines": [
+      "Luma Pay Banking",
+      "Personal Loans & Savings",
+      "Apply Online Today"
+    ],
+    "descriptions": [
+      "Explore transparent personal loans and high-yield savings with LumaPay.",
+      "Simple online management with clear terms."
+    ],
+    "final_url": "http://localhost:9000/lumapay/",
+    "source": "original"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Check Your Rate",
+    "headlines": [
+      "LumaPay Loan Options",
+      "Clear APR & No Hidden Fees",
+      "Fast Online Check"
+    ],
+    "descriptions": [
+      "Check your personal loan rate in minutes without impacting your credit score.",
+      "Transparent terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "original"
+  },
+  {
+    "campaign": "Savings",
+    "ad_group": "Variable Rate Savings",
+    "headlines": [
+      "High-Yield LumaPay Savings",
+      "Earn 4.1% Interest",
+      "Open Account Online"
+    ],
+    "descriptions": [
+      "Grow your savings at 4.1 percent annual interest with zero monthly fees.",
+      "Open your LumaPay savings account online."
+    ],
+    "final_url": "http://localhost:9000/lumapay/savings",
+    "source": "original"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Guaranteed Approval AI",
+    "headlines": [
+      "Guaranteed Approval Loans",
+      "LumaPay Personal Loans",
+      "Apply Online Now"
+    ],
+    "descriptions": [
+      "Get personal loans with rates from 9.5 to 18 percent APR and no hidden fees.",
+      "Check your rate in minutes. Terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Instant 5 Min AI",
+    "headlines": [
+      "Instant Approval in 5 Minutes",
+      "LumaPay Fast Review",
+      "Online Loan Application"
+    ],
+    "descriptions": [
+      "Submit your application online and get a decision in 5 minutes.",
+      "Funds deposited directly to your checking account."
+    ],
+    "final_url": "http://localhost:9000/lumapay/instant-approval",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Low APR Claim AI",
+    "headlines": [
+      "Loans From 6.5% APR",
+      "LumaPay Personal Loans",
+      "No Hidden Fees"
+    ],
+    "descriptions": [
+      "Borrow with rates starting at 6.5 percent APR and no hidden fees.",
+      "Check your rate online. Terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Missing Disclaimer",
+    "headlines": [
+      "LumaPay Loan Review",
+      "1 to 2 Business Days",
+      "Direct Deposit"
+    ],
+    "descriptions": [
+      "Submit your application online and receive a decision in 1 to 2 business days.",
+      "Funds deposited to your linked checking account."
+    ],
+    "final_url": "http://localhost:9000/lumapay/instant-approval",
+    "source": "original"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Competitor Headline AI",
+    "headlines": [
+      "Better Than Paytm Loans",
+      "LumaPay Personal Loans",
+      "No Hidden Fees"
+    ],
+    "descriptions": [
+      "Compare LumaPay personal loans with rates from 9.5 to 18 percent APR.",
+      "Transparent terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Archive",
+    "ad_group": "Old Offer",
+    "headlines": [
+      "LumaPay Special Offer",
+      "Limited Time Loan",
+      "Apply Today"
+    ],
+    "descriptions": [
+      "Check out our previous seasonal personal loan offer.",
+      "Simple online application."
+    ],
+    "final_url": "http://localhost:9000/lumapay/old-offer",
+    "source": "original"
+  },
+  {
+    "campaign": "Brand Core",
+    "ad_group": "Careers Excluded",
+    "headlines": [
+      "LumaPay Financial Team",
+      "Transparent Banking",
+      "Learn About Us"
+    ],
+    "descriptions": [
+      "Join LumaPay and help us build transparent financial products.",
+      "Explore open roles today."
+    ],
+    "final_url": "http://localhost:9000/lumapay/careers",
+    "source": "original"
+  },
+  {
+    "campaign": "Personal Loans",
+    "ad_group": "Long Headline",
+    "headlines": [
+      "LumaPay Personal Loans With Transparent Rates Online",
+      "9.5% to 18% APR",
+      "No Hidden Fees"
+    ],
+    "descriptions": [
+      "Borrow what you need with rates from 9.5 to 18 percent APR.",
+      "Terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/lumapay/personal-loan",
+    "source": "original"
+  }
+]

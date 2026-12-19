@@ -1,0 +1,13 @@
+{
+  "advertiser_name": "StrideLab",
+  "domain": "localhost:9000",
+  "category": "general",
+  "brand_terms": ["StrideLab", "Stride Lab"],
+  "competitor_terms": ["Nike", "Adidas", "Hoka", "Brooks"],
+  "excluded_url_patterns": ["/careers", "/staging", "/admin", "/login"],
+  "allowed_domains": ["localhost:9000"],
+  "banned_phrases": ["miracle", "guaranteed results", "cure"],
+  "required_disclaimers": {
+    "finance": "Terms and conditions apply"
+  }
+}

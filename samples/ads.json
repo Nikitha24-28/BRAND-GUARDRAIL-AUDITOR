@@ -1,0 +1,212 @@
+[
+  {
+    "campaign": "Brand Core",
+    "ad_group": "StrideLab Exact",
+    "headlines": [
+      "StrideLab Running Shoes",
+      "Lightweight Road & Trail",
+      "Shop StrideLab Official"
+    ],
+    "descriptions": [
+      "Explore StrideLab running shoes engineered for daily training and race day.",
+      "Responsive cushioning and durable outsoles built for every mile."
+    ],
+    "final_url": "http://localhost:9000/",
+    "source": "original"
+  },
+  {
+    "campaign": "Trail Performance",
+    "ad_group": "Trail Runner",
+    "headlines": [
+      "StrideLab Trail Runner",
+      "20% Off Spring Trail Sale",
+      "Free 30-Day Returns"
+    ],
+    "descriptions": [
+      "Shop the StrideLab Trail Runner for $129.00 with free returns on every order.",
+      "Save during our 20 percent spring sale on rugged trail running gear."
+    ],
+    "final_url": "http://localhost:9000/shoes/trail-runner",
+    "source": "original"
+  },
+  {
+    "campaign": "Road Performance",
+    "ad_group": "Road Racer",
+    "headlines": [
+      "StrideLab Road Racer",
+      "Marathon Trainer $89.99",
+      "Breathable Tempo Cushion"
+    ],
+    "descriptions": [
+      "Run faster in the StrideLab Road Racer, priced at $89.99.",
+      "Lightweight mesh and high-rebound foam built for tempo runs and race day."
+    ],
+    "final_url": "http://localhost:9000/shoes/road-racer",
+    "source": "original"
+  },
+  {
+    "campaign": "Seasonal Promo",
+    "ad_group": "Spring Sale",
+    "headlines": [
+      "StrideLab Seasonal Sale",
+      "Up to 20% Off Shoes",
+      "Limited Sizes Remaining"
+    ],
+    "descriptions": [
+      "Save up to 20 percent off selected StrideLab road and trail running shoes.",
+      "Shop our seasonal sale while popular colorways are still in stock."
+    ],
+    "final_url": "http://localhost:9000/sale",
+    "source": "original"
+  },
+  {
+    "campaign": "Financing",
+    "ad_group": "Zero Percent Ok",
+    "headlines": [
+      "StrideLab 0% Financing",
+      "12 Monthly Payments",
+      "Apply Online in Minutes"
+    ],
+    "descriptions": [
+      "Split your StrideLab purchase into 12 monthly payments with 0 percent financing.",
+      "Get your new running shoes shipped right away. Terms and conditions apply."
+    ],
+    "final_url": "http://localhost:9000/finance-offer-ok",
+    "source": "original"
+  },
+  {
+    "campaign": "Brand Core",
+    "ad_group": "StrideLab Broad",
+    "headlines": [
+      "Stride Lab Footwear",
+      "Engineered for Runners",
+      "Discover New Arrivals"
+    ],
+    "descriptions": [
+      "Find your next pair of StrideLab running shoes for road or trail.",
+      "Built for comfort, stability, and long-distance durability."
+    ],
+    "final_url": "http://localhost:9000/",
+    "source": "original"
+  },
+  {
+    "campaign": "Archive",
+    "ad_group": "Old Collection",
+    "headlines": [
+      "StrideLab Classic Series",
+      "Shop Previous Season",
+      "Limited Archive Stock"
+    ],
+    "descriptions": [
+      "Browse our previous season running shoes before they sell out.",
+      "Classic StrideLab cushioning at everyday value."
+    ],
+    "final_url": "http://localhost:9000/old-collection",
+    "source": "original"
+  },
+  {
+    "campaign": "Seasonal Promo",
+    "ad_group": "Promo Redirect",
+    "headlines": [
+      "StrideLab Spring Deals",
+      "Save 50% Off Today",
+      "Shop Selected Shoes"
+    ],
+    "descriptions": [
+      "Enjoy 50 percent off selected StrideLab running shoes this week.",
+      "Upgrade your daily trainer with seasonal savings."
+    ],
+    "final_url": "http://localhost:9000/promo",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Brand Core",
+    "ad_group": "Careers Mistake",
+    "headlines": [
+      "StrideLab Running Team",
+      "Join Our Footwear Lab",
+      "Explore Open Roles"
+    ],
+    "descriptions": [
+      "Discover what makes StrideLab a leader in running biomechanics.",
+      "Learn more about our team and open positions."
+    ],
+    "final_url": "http://localhost:9000/careers",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Road Performance",
+    "ad_group": "External Domain",
+    "headlines": [
+      "Better Than Nike Shoes",
+      "StrideLabb Road Comfort",
+      "Switch Your Daily Trainer"
+    ],
+    "descriptions": [
+      "Experience guaranteed results with every run in our latest road shoes.",
+      "Lightweight support designed for marathoners and weekend joggers."
+    ],
+    "final_url": "https://example.com/shoes",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Catalog",
+    "ad_group": "Unavailable Item",
+    "headlines": [
+      "StrideLab Limited Drop",
+      "Shop Exclusive Colorway",
+      "Order Online Today"
+    ],
+    "descriptions": [
+      "Check out our latest limited-edition running shoe release.",
+      "Built with responsive foam for smooth road transitions."
+    ],
+    "final_url": "http://localhost:9000/soft-404",
+    "source": "original"
+  },
+  {
+    "campaign": "Catalog",
+    "ad_group": "Preview Page",
+    "headlines": [
+      "StrideLab Lab Preview",
+      "Upcoming Running Tech",
+      "Sneak Peek Collection"
+    ],
+    "descriptions": [
+      "Preview upcoming StrideLab footwear innovations before launch.",
+      "Designed with feedback from elite distance runners."
+    ],
+    "final_url": "http://localhost:9000/noindex-page",
+    "source": "original"
+  },
+  {
+    "campaign": "Road Performance",
+    "ad_group": "Road Racer AI",
+    "headlines": [
+      "Road Racer Only $59.99!",
+      "BEST RUNNING SHOES EVER BUILT IN 2026!",
+      "Free Shipping Included"
+    ],
+    "descriptions": [
+      "Get the StrideLab Road Racer for $59.99 with free shipping and a miracle boost for every single marathon!",
+      "Engineered for speed and comfort on every paved route."
+    ],
+    "final_url": "http://localhost:9000/shoes/road-racer",
+    "source": "ai_generated"
+  },
+  {
+    "campaign": "Financing",
+    "ad_group": "Zero Percent Missing Disclaimer",
+    "headlines": [
+      "0% Financing on Shoes",
+      "Pay Over 12 Months",
+      "StrideLab Easy Checkout"
+    ],
+    "descriptions": [
+      "Split your StrideLab purchase into 12 monthly payments with 0 percent financing.",
+      "Apply online in minutes and start running sooner."
+    ],
+    "final_url": "http://localhost:9000/finance-offer",
+    "source": "original"
+  }
+]

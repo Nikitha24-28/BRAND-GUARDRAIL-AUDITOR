@@ -1,0 +1,19 @@
+{
+  "advertiser_name": "LumaPay",
+  "domain": "localhost:9000",
+  "category": "finance",
+  "brand_terms": ["LumaPay", "Luma Pay"],
+  "competitor_terms": ["Paytm", "PhonePe", "Bajaj Finserv", "KreditBee"],
+  "excluded_url_patterns": ["/careers", "/admin", "/login"],
+  "allowed_domains": ["localhost:9000"],
+  "banned_phrases": [
+    "guaranteed approval",
+    "no credit check",
+    "get rich",
+    "risk-free returns",
+    "double your money"
+  ],
+  "required_disclaimers": {
+    "finance": "Terms and conditions apply"
+  }
+}
